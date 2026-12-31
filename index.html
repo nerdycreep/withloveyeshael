@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>the fairy garden for you</title>
+<title>happy new year, yasheer!</title>
 <meta name="claude:search" content="An interactive pink fairy New Year card. Tap the jar, open three 3D flowers, make a wish, watch fireworks and open a sealed letter.">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=La+Belle+Aurore&family=Pinyon+Script&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
 <style>
@@ -86,7 +86,7 @@ body.intro.starry #stars{opacity:1}
 <body class="intro">
 <div id="letter" hidden>
 <button id="seal" aria-label="Break the seal and open the letter"><span>for you</span><i>N</i></button>
-<article><p id="to"></p><p id="body"></p><p>With love, </p><p id="from"></p><button id="close">Fold it back</button></article>
+<article><p id="to"></p><p id="body"></p><p>With Love, </p><p id="from"></p><button id="close">Fold it back</button></article>
 </div>
 <div id="vignette"></div><div class="bar"></div><div class="bar low"></div>
 <div id="stars"></div><div id="moon" role="button" tabindex="0" aria-label="The moon"></div>
@@ -96,10 +96,10 @@ body.intro.starry #stars{opacity:1}
 <!-- GANTI ISI DI SINI. Jumlah peri dan bunga mengikuti jumlah item di "bunga". -->
 <script type="application/json" id="data">
 {
-  "penerima": "Nando",
-  "pengirim": "Lili",
+  "penerima": "yasheer",
+  "pengirim": "yeshael",
   "pembuka": [
-    "Hey Nando",
+    "Hey",
     "Before this year slips away…",
     "look up for a second."
   ],
@@ -110,7 +110,7 @@ body.intro.starry #stars{opacity:1}
   "bunga": [
     {
       "judul": "something I noticed",
-      "teks": "I noticed how you never gave up, even when things got hard"
+      "teks": "No matter how random our conversations got, having you around always meant something to me."
     },
     {
       "judul": "a small thank you",
@@ -121,7 +121,7 @@ body.intro.starry #stars{opacity:1}
       "teks": "May 2027 bring you closer to the dreams you've been quietly working towards."
     }
   ],
-  "surat": "I could’ve simply said “happy new year” and called it a day, but someone as special as you deserves more than just a few words.\n\nAs we step into 2027, I hope you leave behind everything that made your heart feel heavy. I hope this year brings you endless reasons to smile, little moments worth remembering, and happiness that stays a little longer. Keep the people who make your heart feel at home, and never let go of the dreams that make your eyes sparkle.\n\nAnd among all the unexpected things this year brought, meeting you is something I'm genuinely grateful for. I'm happy our paths crossed, and I hope this is only the beginning of many more memories, silly moments, late-night conversations, and beautiful stories we'll get to share together.\n\nIf there's one thing I wish for this new year, it's that we get to keep choosing each other, growing closer, and making each other happy along the way.\n\nHappy New Year, my favorite person.",
+  "surat": "before this year comes to an end, i just want to say that meeting you was one of the little things i’m genuinely glad happened to me this year. it’s funny how someone can come into your life unexpectedly and somehow become someone i enjoy talking to.\n\ni hope 2027 treats you kindly yaa yayas, brings you closer to everything you’ve been dreaming of, and gives you countless reasons to smile. semoga tahun ini membawa banyak hal baik buat kamu, melancarkan segala urusanmu, dan semoga apa pun yang sedang kamu usahakan bisa menemukan jalannya.\n\ni don’t really know what the next year has in store for us, but if there’s one thing i wouldn’t mind, it’s getting to know you a little more, sharing more conversations, and making a few more memories along the way. i’d love to see where things go, without having to rush anything.\n\nthank you for being one of the unexpected yet lovely parts of my year. here’s to another 365 days, and hopefully, a little more of us in them.\n\nhappy new year yasheer!\ntake care of yourself, always. ♡",
   "lagu": ""
 }
 </script>
@@ -371,7 +371,7 @@ function openLetter(){
   if(!sheet.style.backgroundImage){ sheet.style.backgroundImage = `url(${paper()})`; sheet.style.clipPath = deckle(); }
   const o = $('#letter'); o.hidden = false; o.className = ''; $('#seal i').textContent = D.penerima[0];
   $('#seal').onclick = () => { o.className = 'open'; chime(); };
-  $('#to').textContent = `Dear ${D.penerima},`; $('#body').textContent = D.surat; $('#from').textContent = D.pengirim;
+  $('#to').textContent = 'hi yasheer!!'; $('#body').textContent = D.surat; $('#from').innerHTML = '<a href="https://t.me/icedcakeu" target="_blank" rel="noopener" style="all:unset;cursor:pointer;text-decoration:underline">yeshael</a>';
   $('#close').onclick = () => { o.hidden = true; panel('The sky is yours', 'Tap anywhere above to set off fireworks.', 'Read the letter again', openLetter); };
 }
 
